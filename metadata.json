@@ -1,0 +1,5 @@
+{
+  "name": "DJ GigNet",
+  "description": "An application for DJs to manage their local contacts for booking musical events and gigs. Keep track of promoters, venue owners, and other industry connections in one place.",
+  "requestFramePermissions": []
+}
